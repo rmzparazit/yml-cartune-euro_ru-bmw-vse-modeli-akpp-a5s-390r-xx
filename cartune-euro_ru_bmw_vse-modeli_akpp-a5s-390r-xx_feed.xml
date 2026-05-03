@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:10">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="4586698638">АКПП A5S 390R для BMW</category>
+    </categories>
+    <offers>
+      <offer id="67294124781774197134063585964366346840" available="true" type="vendor.model">
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <price>104999.00</price>
+        <oldprice>115498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4586698638</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_056.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_057.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_058.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_059.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>A5S 390R XX 3 2003 E46 M54B30</model>
+        <description>Контрактная автоматическая коробка передач A5S 390R для BMW 3 серии E46 2003 года с двигателем M54B30. Оригинальный пробег 166282 км, подтвержденный аукционным листом</description>
+        <sales_notes>Пробег 166282 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>АКПП A5S 390R - XX</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">24007515279</param>
+        <param name="Пробег">166282 км</param>
+      </offer>
+      <offer id="232959120565578838676362203928801574536" available="true" type="vendor.model">
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <price>104999.00</price>
+        <oldprice>115498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4586698638</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_056.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_057.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_058.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_059.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>A5S 390R XX 3 2003 E46 M54B30</model>
+        <description>Б/у АКПП A5S 390R от BMW 3 (E46) 2003 г.в. Двигатель M54B30 306S3. Пробег 166282 км. В наличии в Москве. Возможна проверка перед покупкой.</description>
+        <sales_notes>Пробег 166282 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>АКПП A5S 390R - XX</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">24007515279</param>
+        <param name="Пробег">166282 км</param>
+      </offer>
+      <offer id="311086555629208011145837019248998030349" available="true" type="vendor.model">
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <price>104999.00</price>
+        <oldprice>115498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4586698638</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_056.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_057.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_058.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_059.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>A5S 390R XX 3 2003 E46 M54B30</model>
+        <description>Контрактная коробка передач A5S 390R для BMW 3 E46. Оригинальный пробег 166282 км. Аукционный лист прилагается. Номер 24007515279. Доставка по РФ.</description>
+        <sales_notes>Пробег 166282 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>АКПП A5S 390R - XX</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">24007515279</param>
+        <param name="Пробег">166282 км</param>
+      </offer>
+      <offer id="219898778732433210970750665843938499641" available="true" type="vendor.model">
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <price>104999.00</price>
+        <oldprice>115498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4586698638</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_056.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_057.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_058.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_059.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>A5S 390R XX 3 2003 E46 M54B30</model>
+        <description>Автоматическая трансмиссия A5S 390R с BMW 3 (E46) 2003 года. Пробег 166282 км. Двигатель M54B30. Есть аукционный лист. Цена 104999 руб.</description>
+        <sales_notes>Пробег 166282 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>АКПП A5S 390R - XX</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">24007515279</param>
+        <param name="Пробег">166282 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="4586698638">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-a5s-390r-xx/</url>
+        <name>АКПП A5S 390R для BMW</name>
+        <description>Автоматическая коробка передач A5S 390R для BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+      </collection>
+      <collection id="col_67294124781774197134063585964366346840">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 c доставкой</name>
+        <description>Контрактная автоматическая коробка передач A5S 390R для BMW 3 серии E46 2003</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+      </collection>
+      <collection id="col_232959120565578838676362203928801574536">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 с гарантией</name>
+        <description>Б/у АКПП A5S 390R от BMW 3 (E46) 2003 г.в. Двигатель M54B30 306S3.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+      </collection>
+      <collection id="col_311086555629208011145837019248998030349">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 заказать</name>
+        <description>Контрактная коробка передач A5S 390R для BMW 3 E46.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+      </collection>
+      <collection id="col_219898778732433210970750665843938499641">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ddbea/</url>
+        <name>АКПП A5S 390R XX BMW 3 2003 E46 M54B30 купить</name>
+        <description>Автоматическая трансмиссия A5S 390R с BMW 3 (E46) 2003 года. Пробег 166282 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/91/0009_91_055.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
